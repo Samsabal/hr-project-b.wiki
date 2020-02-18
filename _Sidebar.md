@@ -1,7 +1,7 @@
 * [Home](https://github.com/Samsabal/hr-project-b/wiki/Documents)
 
-* [Project Structure](Link)
+* [Project Structure](https://github.com/Samsabal/hr-project-b/wiki/Project-Structure)
 
-* [Documents](Link)
+* [Documents](https://github.com/Samsabal/hr-project-b/wiki/Documents)
 
-* [Scrum](Link)
+* [Scrum](https://github.com/Samsabal/hr-project-b/wiki/Scrum)
