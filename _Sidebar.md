@@ -1,4 +1,4 @@
-* [Home](https://github.com/Samsabal/hr-project-b/wiki/Documents)
+* [Home](https://github.com/Samsabal/hr-project-b/wiki)
 
 * [Project Structure](https://github.com/Samsabal/hr-project-b/wiki/Project-Structure)
 
