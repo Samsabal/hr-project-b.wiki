@@ -13,7 +13,7 @@
 
 * Notulen
   * P.O. Meetings
-    * 18-02-2020
+    * [18-02-2020](https://github.com/Samsabal/hr-project-b/wiki/PO-18-02-2020)
   * Sprint Planning Meeting
   * Sprint Retrospective
   * Sprint Review
