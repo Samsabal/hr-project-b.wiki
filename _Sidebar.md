@@ -17,3 +17,5 @@
   * Sprint Planning Meeting
   * Sprint Retrospective
   * Sprint Review
+
+* [Definities]()
