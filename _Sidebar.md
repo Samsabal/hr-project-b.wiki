@@ -9,3 +9,4 @@
   * [Interview](https://github.com/Samsabal/hr-project-b/wiki/Interview)
 
 * [Scrum](https://github.com/Samsabal/hr-project-b/wiki/Scrum)
+  * [Scrum Master Rotation](https://github.com/Samsabal/hr-project-b/wiki/Master-Rotation)
