@@ -1,0 +1,8 @@
+## Global Requirements
+Een heel abstracte requirement zoals het kopen/verkopen van tickets. Splits deze op en maak het steeds minder abstract. Voorbeeld:  
+* Op de site van hogeschool wil ik online kunnen studeren.
+  * Ik wil online een boek kunnen lezen.
+    * Ik wil door dit boek kunnen bladeren.
+  * Ik wil aantekeningen kunnen maken.
+
+Hoe abstract het is ligt aan de werkmethode, materiekennis, technische kennis en taalkennis. Bij Agile kan je valideren met de P.O. dus hoeft het detail niveau niet zo hoog te zijn.
