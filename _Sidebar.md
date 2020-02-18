@@ -1,5 +1,7 @@
-* [Test](https://github.com/Samsabal/hr-project-b/wiki/Documents)
+* [Home](https://github.com/Samsabal/hr-project-b/wiki/Documents)
 
-* dkjaksbda
+* [Project Structure](Link)
 
-* sdaajdjka
+* [Documents](Link)
+
+* [Scrum](Link)
