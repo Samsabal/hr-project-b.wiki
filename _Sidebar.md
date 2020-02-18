@@ -10,3 +10,10 @@
 
 * [Scrum](https://github.com/Samsabal/hr-project-b/wiki/Scrum)
   * [Scrum Master Rotation](https://github.com/Samsabal/hr-project-b/wiki/Master-Rotation)
+
+* Notulen
+  * P.O. Meetings
+    * 18-02-2020
+  * Sprint Planning Meeting
+  * Sprint Retrospective
+  * Sprint Review
