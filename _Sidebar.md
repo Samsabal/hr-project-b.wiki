@@ -18,4 +18,4 @@
   * Sprint Retrospective
   * Sprint Review
 
-* [Definities]()
+* [Definities](https://github.com/Samsabal/hr-project-b/wiki/Definities)
