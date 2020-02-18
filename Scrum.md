@@ -1,1 +1,1 @@
-test
+* [Scrum Master Rotation](https://github.com/Samsabal/hr-project-b/wiki/Master-Rotation)
