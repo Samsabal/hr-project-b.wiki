@@ -6,3 +6,6 @@ Een heel abstracte requirement zoals het kopen/verkopen van tickets. Splits deze
   * Ik wil aantekeningen kunnen maken.
 
 Hoe abstract het is ligt aan de werkmethode, materiekennis, technische kennis en taalkennis. Bij Agile kan je valideren met de P.O. dus hoeft het detail niveau niet zo hoog te zijn.
+
+## Requirements
+Iets duidelijk formuleren waar je programma aan moet voldoen. Bij requirements moet je ook formuleren hoe je dat geen gaat testen.
