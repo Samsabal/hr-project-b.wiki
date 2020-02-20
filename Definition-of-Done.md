@@ -1,4 +1,4 @@
-# Defenition of Done
+# Definition of Done
 
 Dit document is opgesteld om te worden gebruikt als exit criteria voor een sprint.
 Een checklist met kwaliteitseisen die afgevinkt moeten worden voor elke **User Story** aan het einde van de sprint.  
