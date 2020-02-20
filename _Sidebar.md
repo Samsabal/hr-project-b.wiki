@@ -18,6 +18,6 @@
   * Sprint Retrospective
   * Sprint Review
   * Project Meetings
-    * [20-2-2020]()
+    * [20-2-2020](https://github.com/Samsabal/hr-project-b/wiki/20-2-2020)
 
 * [Definities](https://github.com/Samsabal/hr-project-b/wiki/Definities)
