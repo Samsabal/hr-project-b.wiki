@@ -17,5 +17,7 @@
   * Sprint Planning Meeting
   * Sprint Retrospective
   * Sprint Review
+  * Project Meetings
+    * [20-2-2020]()
 
 * [Definities](https://github.com/Samsabal/hr-project-b/wiki/Definities)
