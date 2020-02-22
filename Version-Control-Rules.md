@@ -8,16 +8,13 @@
 
 # Versiebeheer 🎂
 
-Je begint bij 0.
-0 is unreleased.
+1. Je begint bij versie `0.0.0`. 
+2. Het 1e getal is voor Major releases.
+3. Het 2e getal is voor Features en grote Updates.
+4. Het 3e getal is voor Hotfixes en kleine Changes.
 
-1e getal is voor major released.
-
-2e getal is voor features/ grote updates.
-
-3e getal is voor hotfixes, kleine changes.
-
-Bij veranderingen die je hebt gemaakt zet je neer:
- - Nieuwe features/added
- - Fixes
- - Changes
+Bij veranderingen die je maakt beschrijf één van de volgende:
+- Added features
+- Nieuwe features
+- Fixes
+- Changes
