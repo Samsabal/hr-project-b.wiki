@@ -9,6 +9,6 @@ Een checklist met kwaliteitseisen die afgevinkt moeten worden voor elke **User S
 - [ ] De code is gereviewd door iedereen en GIT
 - [ ] De wens van de User Story moet zijn voldaan 
 - [ ] Code bevat geen Errors
-- [ ] Code moet user testes zijn
+- [ ] Code moet user-tested zijn
 - [ ] Product Owner moet het goedgekeurd hebben
 - [ ] Voldoet aan acceptatie criteria
