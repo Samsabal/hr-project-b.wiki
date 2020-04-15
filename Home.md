@@ -12,7 +12,7 @@ Limit all lines to  a maximum of 79 characters.
 PascalCase (ClassName)
 
 ### Variable names
-CamelCase (variableName)
+camelCase (variableName)
 
 ### Functions names
 Lowercase, with words seperated by underscores (function_name)
