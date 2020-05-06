@@ -19,6 +19,7 @@
     * [17-3-2020](https://github.com/Samsabal/hr-project-b/wiki/17-2-2020)
     * [24-3-2020](https://github.com/Samsabal/hr-project-b/wiki/3-24-2020)
     * [7-4-2020](https://github.com/Samsabal/hr-project-b/wiki/7-4-2020)
+    * [08-5-2020](https://github.com/Samsabal/hr-project-b/wiki/08-05-2020)
   * Sprint Planning Meeting
     * [11-3-2020](https://github.com/Samsabal/hr-project-b/wiki/12-3-2020)
     * [2-4-2020](https://github.com/Samsabal/hr-project-b/wiki/2-4-2020)
@@ -28,6 +29,5 @@
     * [20-2-2020](https://github.com/Samsabal/hr-project-b/wiki/20-2-2020)
   * Skills meetings
     * [04-5-2020](https://github.com/Samsabal/hr-project-b/wiki/04-05-2020)
-    * [08-5-2020](https://github.com/Samsabal/hr-project-b/wiki/08-05-2020)
 
 * [Definities](https://github.com/Samsabal/hr-project-b/wiki/Definities)
