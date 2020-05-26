@@ -20,6 +20,7 @@
     * [24-3-2020](https://github.com/Samsabal/hr-project-b/wiki/3-24-2020)
     * [7-4-2020](https://github.com/Samsabal/hr-project-b/wiki/7-4-2020)
     * [08-5-2020](https://github.com/Samsabal/hr-project-b/wiki/08-05-2020)
+    * [26-05-2020](https://github.com/Samsabal/hr-project-b/wiki/26-05-2020)
   * Sprint Planning Meeting
     * [11-3-2020](https://github.com/Samsabal/hr-project-b/wiki/12-3-2020)
     * [2-4-2020](https://github.com/Samsabal/hr-project-b/wiki/2-4-2020)
