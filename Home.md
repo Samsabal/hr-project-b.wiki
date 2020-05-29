@@ -8,16 +8,5 @@
 Limit all lines to  a maximum of 79 characters.
 
 ## Naming convention
-### Class names
-PascalCase (ClassName)
-
-### Variable names
-camelCase (variableName)
-
-### Functions names
-Lowercase, with words seperated by underscores (function_name)
-
-### Constants
-All capital letters with underscores seperating words (MAX_OVERFLOW)
-
+[C%23-Coding-Standards-and-Naming-Conventions](https://github.com/Samsabal/hr-project-b/wiki/C%23-Coding-Standards-and-Naming-Conventions)
 
