@@ -8,5 +8,5 @@
 Limit all lines to  a maximum of 79 characters.
 
 ## Naming convention
-[C%23-Coding-Standards-and-Naming-Conventions](https://github.com/Samsabal/hr-project-b/wiki/C%23-Coding-Standards-and-Naming-Conventions)
+[C# Coding Standards and Naming Conventions](https://github.com/Samsabal/hr-project-b/wiki/C%23-Coding-Standards-and-Naming-Conventions)
 
