@@ -7,6 +7,7 @@
   * [Requirements](https://github.com/Samsabal/hr-project-b/wiki/Requirements)
   * [Version Control Rules](https://github.com/Samsabal/hr-project-b/wiki/Version-Control-Rules)
   * [Interview](https://github.com/Samsabal/hr-project-b/wiki/Interview)
+  * [Naming Convention](https://github.com/Samsabal/hr-project-b/wiki/C%23-Coding-Standards-and-Naming-Conventions)
 
 * Scrum
   * [Scrum Master Rotation](https://github.com/Samsabal/hr-project-b/wiki/Master-Rotation)
