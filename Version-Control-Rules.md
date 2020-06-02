@@ -15,6 +15,5 @@
 
 Bij veranderingen die je maakt beschrijf één van de volgende:
 - Added features
-- Nieuwe features
 - Fixes
 - Changes
